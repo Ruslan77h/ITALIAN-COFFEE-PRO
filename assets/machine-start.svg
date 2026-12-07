@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-label="ICP Start">
+  <defs>
+    <linearGradient id="metal" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f2f4f7"/><stop offset=".28" stop-color="#737d89"/>
+      <stop offset=".55" stop-color="#252b34"/><stop offset=".82" stop-color="#aeb7c2"/><stop offset="1" stop-color="#343b45"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#404956"/><stop offset="1" stop-color="#11151b"/>
+    </linearGradient>
+    <filter id="shadow"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <ellipse cx="360" cy="444" rx="230" ry="28" fill="#000" opacity=".45" filter="url(#shadow)"/>
+  <rect x="145" y="92" width="430" height="320" rx="28" fill="#252a32" stroke="url(#metal)" stroke-width="13"/>
+  <rect x="174" y="122" width="372" height="112" rx="12" fill="url(#glass)" stroke="#596371" stroke-width="4"/>
+  <rect x="205" y="145" width="108" height="62" rx="8" fill="#0d131a" stroke="#ff8a24" stroke-width="4"/>
+  <circle cx="259" cy="176" r="18" fill="#ff8a24" opacity=".9"/>
+  <rect x="348" y="151" width="156" height="12" rx="6" fill="#9aa5b2" opacity=".7"/>
+  <rect x="348" y="178" width="112" height="8" rx="4" fill="#687482"/>
+  <rect x="215" y="249" width="280" height="15" rx="7" fill="url(#metal)"/>
+  <path d="M350 263 L350 305 L400 305 L400 263" fill="#141a22" stroke="#aeb7c2" stroke-width="7"/>
+  <path d="M374 307 C366 328 368 342 375 354" fill="none" stroke="#ff8a24" stroke-width="6" stroke-linecap="round"/>
+  <rect x="260" y="355" width="200" height="23" rx="7" fill="#0b0f14" stroke="#7c8794" stroke-width="5"/>
+  <rect x="188" y="385" width="344" height="15" rx="7" fill="url(#metal)"/>
+  <circle cx="514" cy="281" r="16" fill="#ff8a24"/>
+  <path d="M575 155 h42 v160 h-42" fill="none" stroke="#aeb7c2" stroke-width="9" stroke-linecap="round"/>
+  <path d="M575 315 h42" stroke="#ff8a24" stroke-width="8" stroke-linecap="round"/>
+  <text x="360" y="474" fill="#dbe1e8" font-family="Arial,sans-serif" font-size="22" text-anchor="middle" letter-spacing="5">ICP START</text>
+</svg>

@@ -1,0 +1,7 @@
+ПЕРЕД ПУБЛІКАЦІЄЮ
+1. Перевірте телефон та email у contacts.html і script.js.
+2. Перевірте підпис у футері index.html, catalog.html, about.html, delivery.html, contacts.html.
+3. За потреби замініть демонстраційні ціни й описи.
+4. Завантажте всі файли та папку assets у корінь публічного GitHub-репозиторію.
+5. У Settings → Pages оберіть Deploy from a branch → main → /(root) → Save.
+6. Перевірте опублікований сайт у приватному вікні браузера.
